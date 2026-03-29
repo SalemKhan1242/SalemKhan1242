@@ -3,7 +3,7 @@
 🎓 B.Tech AIML student at VIT Bhopal  
 📅 Year: 2025-2029
 
-🌱 I hope to learn how to build impactful AI/ML solutions and apply them to real-world problems.
+I hope to learn how to build impactful AI/ML solutions and apply them to real-world problems.
 
 ---
 
