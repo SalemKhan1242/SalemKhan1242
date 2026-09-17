@@ -11,8 +11,7 @@ I hope to learn how to build impactful AI/ML solutions and apply them to real-wo
 - 🎓 B.Tech AIML student at VIT Bhopal  
 - 🤖 Passionate about AI & Machine Learning  
 - 🇮🇳 National-level shooter  
-- 🌱 Currently learning and building cool projects  
-- 🤝 Open to collaboration  
+- 🌱 Currently learning and building cool projects   
 - ⚡ Fun fact: I balance coding with shooting precision
 
 - ## 🛠️ Skills (Learning)
